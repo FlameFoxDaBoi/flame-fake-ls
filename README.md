@@ -67,3 +67,5 @@ Because this project uses **only Python's built-in standard library** (`time`, `
 - [x] Simulated `apt` package manager with progress bars
 - [ ] Complete `ping` response simulation & `help` menu
 - [ ] Add simulated `nmap` scan output
+- [ ] Add other commands in update
+- [ ] fix help (currently unavailable
