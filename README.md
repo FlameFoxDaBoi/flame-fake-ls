@@ -7,6 +7,5 @@
 
 A simulated **Kali Linux 2026 & Windows Subsystem for Linux (WSL)** boot sequence and interactive bash terminal written in pure Python, featuring ANSI color styling, multi-stage password authentication, a background security watchdog thread, and animated progress bars.
 
-- 'help' command still in progress
 - to use, download main.py and run with python compatible software such as Python IDE, Spyder, or Microsoft VSCode
 - **NOT** MOBILE COMPATIBLE (sadly, not yet. someday, though.. someday..)
