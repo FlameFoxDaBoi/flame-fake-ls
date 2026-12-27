@@ -3,11 +3,16 @@ import random
 import threading
 import os
 import getpass
+
+#README: This is a simple bash terminal emulator for educational purposes only. Passwords: !ntelC0RE
+
+#ANSI color codes
 GREEN = "\033[92m"
 RED = "\033[91m"
 RESET = "\033[0m"
 ICE_BLUE = "\033[38;2;195;230;255m"
 access = True
+#security watchdog thread to monitor access status
 def security_watchdog():
     while True:
         if not access:
@@ -15,9 +20,11 @@ def security_watchdog():
             os._exit(0)
         time.sleep(0.0000001)
 threading.Thread(target=security_watchdog, daemon=True).start()
+#password resets at the start of the program to ensure security
 password = ""
 inAppPassword = ""
 nmapIsInstalled = False
+#access prompt
 print(f"{GREEN}This is a private and/or restricted app. to continue, please allow access to the app with your password, then enter your in-app pasword when prompted.{RESET}")
 print(f"{ICE_BLUE}Asking for access...{RESET}")
 time.sleep(random.randint(1,5))
@@ -32,11 +39,13 @@ elif allow == "n":
     time.sleep(0.1)
 else:
     access = False
+    #custom syntax error for unexpected input
     print(f"{RED}SYNTAX ERROR: unexpected '{allow}' at 'Allow this app to make changes to your device? (Y/N)' <- HERE{RESET}")
     time.sleep(0.1)
 print("Allow this app to make changes to your device? (Y/N) \n FlameFox's Linux Subsystem Boot v0.0.1 \n Publisher: Unknown, traceback_file: github.com/user/flamefoxdaboi \n Licensed = .type(opensource)")
 time.sleep(0.12)
 tries = 0
+#basic password loop with try limit to prevent brute force attacks
 if access == True:
     while password != "!ntelC0RE" and access == True:
         print("Enter Your Password To Trust This App By [ERR: PUBLISHER_UNKNOWN (ERR-0)] \n", end = "")
@@ -65,6 +74,7 @@ tries = 0
 if access == True:
     while inAppPassword != "!ntelC0RE" and access == True:
         for char in "Enter the password for your bash account (flamefox5102_) ":
+            #uses flush = True combined with for char in var to create a typing effect for the text
             print(f"{GREEN}{char}{RESET}", end = "", flush = True)
             time.sleep(0.005)
         print()
@@ -79,7 +89,7 @@ if access == True:
 if access == True:
     print(f"{GREEN}FlameFox's Linux Subsytem Boot v0.0.1. Booting from: Kali Linux 2026.\nType 'sudo apt update latest' to get the latest updates. Type 'help' for a basic command list.{RESET}")
     while access ==  True:
-        bash = input(f"{GREEN}bash$~{GREEN}").strip().lower()
+        bash = input(f"{GREEN}bash$~{GREEN}").strip().lower() #main bash prompt for user, with .lower() to allow lower and uppercase
         if bash == "sudo apt update latest":
             time.sleep(0.5)
             print(f"{ICE_BLUE}Hit:1 https://kali.org kali-rolling InRelease")
@@ -174,3 +184,5 @@ if access == True:
             time.sleep(random.uniform(0.1, 2))
             access = False
             time.sleep(0.1)
+        elif bash == "help":
+            print(f"{GREEN}==FlameFox's Linux Subsystem for Github Version 0.0.1 Command list==\n\nsudo apt update latest - Updates terminal to latest edition.\nsudo apt install <library> - Installs user specified library.\nping <ip/website/email> - Pings user specified server.\nhelp - Displays a basic command list.\nend - Ends the private bash terminal session and revokes access to the app.{RESET}")
