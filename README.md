@@ -9,3 +9,4 @@ A simulated **Kali Linux 2026 & Windows Subsystem for Linux (WSL)** boot sequenc
 
 - 'help' command still in progress
 - to use, download main.py and run with python compatible software such as Python IDE, Spyder, or Microsoft VSCode
+- **NOT** MOBILE COMPATIBLE (sadly, not yet. someday, though.. someday..)
