@@ -1,7 +1,7 @@
 # 🦊 FlameFox's Linux Subsystem Boot (v0.0.1)
 
 ![Python](https://img.shields.io/badge)
-![Dependencies][(https://img.shields.io/badge)
+![Dependencies](https://img.shields.io/badge)
 ![Platform](https://img.shields.io/badge)
 ![License](https://img.shields.io/badge)
 
