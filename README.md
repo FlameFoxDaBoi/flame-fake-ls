@@ -65,7 +65,7 @@ Because this project uses **only Python's built-in standard library** (`time`, `
 - [x] Background `security_watchdog` daemon thread
 - [x] Two-step UAC & Bash password authentication
 - [x] Simulated `apt` package manager with progress bars
-- [ ] Complete `ping` response simulation & `help` menu
+- [x] Complete `ping` response simulation
 - [ ] Add simulated `nmap` scan output
 - [ ] Add other commands in update
-- [ ] fix help (currently unavailable
+- [ ] make help menu(currently unavailable)
